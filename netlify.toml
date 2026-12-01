@@ -10,6 +10,19 @@
   publish = "public"
   port = 8888
 
+# Retired legacy signing board. Force these rules over retained static assets.
+[[redirects]]
+  from = "/signing-sessions"
+  to = "/retired-signing.html"
+  status = 410
+  force = true
+
+[[redirects]]
+  from = "/signing-sessions/*"
+  to = "/retired-signing.html"
+  status = 410
+  force = true
+
 [[redirects]]
   from = "/api/thunder-bowl/auth"
   to = "/.netlify/functions/thunder-auth"

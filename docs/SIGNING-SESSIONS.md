@@ -1,6 +1,8 @@
 # Signing Sessions — how it's built and how to move it
 
-Contractor sign-up board for Saturday signing sessions. Live at `https://pipsprojects.com/signing-sessions/`.
+**Retired December 1, 2026 by owner request.** The former address `https://pipsprojects.com/signing-sessions/` returns a retirement page. Both database schedules are disabled, reminder functions are inert, client API privileges are revoked, and all four Edge Functions return HTTP 410. The remaining sections describe the historical implementation, not an active service.
+
+Source history and an encrypted record archive are preserved at `D:/CODEX/_security_backups/signing-sessions-original/retired-20261201/`. The database records are retained. Do not restore schedules, public privileges, or historical function implementations without explicit owner authorization. This is separate from both the retired `saturday-signing-sessions` application and the current Unified portal.
 
 ## Pieces
 
